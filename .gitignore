@@ -1,0 +1,62 @@
+﻿
+# Medical datasets
+datasets/
+
+# Trained models
+models/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Experiment results
+results/
+outputs/
+runs/
+checkpoints/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Compressed datasets
+*.zip
+*.rar
+*.tar
+*.gz
+
+# System files
+.DS_Store
+Thumbs.db
+
