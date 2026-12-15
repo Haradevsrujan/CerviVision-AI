@@ -1,0 +1,6 @@
+Experiment,Configuration,accuracy,macro_f1,auroc,sensitivity,specificity
+EXP46,ImageNet baseline,73.00 ± 10.95,67.71 ± 18.38,83.07 ± 5.31,83.81 ± 10.26,55.83 ± 31.68
+EXP48,BUET single image,73.00 ± 5.70,71.97 ± 5.71,80.48 ± 5.15,74.29 ± 6.11,71.67 ± 9.03
+EXP49,Multimodal concatenation,75.00 ± 6.12,74.05 ± 5.90,83.07 ± 2.55,76.43 ± 12.81,74.17 ± 7.45
+EXP50,Attention + modality dropout,70.00 ± 7.91,69.08 ± 8.14,81.85 ± 2.61,68.33 ± 13.69,74.17 ± 17.03
+EXP47,Complete proposed transfer,70.00 ± 6.12,68.49 ± 6.49,84.02 ± 2.86,71.67 ± 15.14,69.17 ± 18.07
